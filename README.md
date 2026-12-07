@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-dvsa-olicence-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-dvsa-olicence-mcp.html)
 
 # meok-dvsa-olicence-mcp
 
@@ -21,7 +20,6 @@ Recent Traffic Commissioner public decisions (2024-25) include:
 - **Tom Kingston** — disqualified following maintenance investigation
 - **Cheryl James** — TM repute lost, revocation upheld
 - **Robert Ogilvie** — disqualified, repute lost, multiple PG9s
-
 
 This MCP gives **named Transport Managers, owner-operators, and transport solicitors** the callable toolkit for:
 
